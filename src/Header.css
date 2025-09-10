@@ -1,0 +1,28 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.headerBlock{
+    background-color: orangered;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-inline: 2rem;
+}
+
+.brandName{
+    color: white;
+}
+
+.links{
+    display: flex;
+    gap: 1.5rem;
+}
+
+.links a{
+    text-decoration: none;
+    color: white;
+}
